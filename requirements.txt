@@ -1,0 +1,8 @@
+streamlit>=1.35.0
+
+openai
+pandas
+numpy
+requests
+python-dotenv
+pydantic
