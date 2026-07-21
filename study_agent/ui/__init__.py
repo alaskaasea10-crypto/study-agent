@@ -1,2 +1,0 @@
-"""Optional UI package."""
-

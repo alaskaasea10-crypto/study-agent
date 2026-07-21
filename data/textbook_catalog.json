@@ -1,0 +1,99 @@
+[
+  {
+    "course": "高等数学",
+    "textbook_name": "高等数学 同济版",
+    "publisher_or_source": "本地教材目录",
+    "chapters": [
+      "函数与极限",
+      "导数与微分",
+      "微分中值定理与导数应用",
+      "不定积分",
+      "定积分",
+      "定积分应用",
+      "微分方程",
+      "空间解析几何与向量代数",
+      "多元函数微分法",
+      "重积分",
+      "曲线积分与曲面积分",
+      "无穷级数"
+    ],
+    "suitable_for": "高等数学期末、考研基础复习",
+    "difficulty": "一般到较难",
+    "tags": ["高等数学", "期末", "考研", "数学基础"],
+    "source_type": "local_catalog"
+  },
+  {
+    "course": "大学英语",
+    "textbook_name": "新视野大学英语",
+    "publisher_or_source": "本地教材目录",
+    "chapters": [
+      "词汇",
+      "语法",
+      "阅读理解",
+      "听力",
+      "翻译",
+      "写作",
+      "长难句分析"
+    ],
+    "suitable_for": "大学英语期末、四六级基础能力提升",
+    "difficulty": "一般",
+    "tags": ["大学英语", "词汇", "阅读", "写作", "听力"],
+    "source_type": "local_catalog"
+  },
+  {
+    "course": "Python程序设计",
+    "textbook_name": "Python程序设计基础",
+    "publisher_or_source": "本地教材目录",
+    "chapters": [
+      "Python基础语法",
+      "数据类型",
+      "条件判断",
+      "循环结构",
+      "函数",
+      "文件处理",
+      "面向对象",
+      "异常处理",
+      "数据分析入门",
+      "小项目实践"
+    ],
+    "suitable_for": "程序设计入门、课程实验和期末复习",
+    "difficulty": "入门到一般",
+    "tags": ["Python", "编程", "课程设计", "实践"],
+    "source_type": "local_catalog"
+  },
+  {
+    "course": "线性代数",
+    "textbook_name": "线性代数",
+    "publisher_or_source": "本地教材目录",
+    "chapters": [
+      "行列式",
+      "矩阵",
+      "向量组",
+      "线性方程组",
+      "特征值与特征向量",
+      "二次型"
+    ],
+    "suitable_for": "线性代数期末和数学基础复习",
+    "difficulty": "一般",
+    "tags": ["线性代数", "矩阵", "向量", "期末"],
+    "source_type": "local_catalog"
+  },
+  {
+    "course": "概率论与数理统计",
+    "textbook_name": "概率论与数理统计",
+    "publisher_or_source": "本地教材目录",
+    "chapters": [
+      "随机事件与概率",
+      "随机变量及其分布",
+      "多维随机变量",
+      "数字特征",
+      "大数定律与中心极限定理",
+      "参数估计",
+      "假设检验"
+    ],
+    "suitable_for": "概率论期末、统计基础和考研数学复习",
+    "difficulty": "一般到较难",
+    "tags": ["概率论", "数理统计", "期末", "考研"],
+    "source_type": "local_catalog"
+  }
+]
